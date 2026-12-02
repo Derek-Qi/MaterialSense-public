@@ -4,7 +4,7 @@ MaterialSense is a research and educational Python project that predicts concret
 
 [![CI](https://github.com/Derek-Qi/MaterialSense-public/actions/workflows/ci.yml/badge.svg)](https://github.com/Derek-Qi/MaterialSense-public/actions/workflows/ci.yml)
 
-**中文简介：** MaterialSense 是一个使用 AI 辅助开发的混凝土抗压强度预测研究与教学项目，包含按配方分组的评估、预测区间和交互界面。跨来源实验属于探索性评估，不能作为工程设计依据。[查看中文项目介绍](https://derekqi.com/zh/projects/materialsense/)。
+**中文简介：** MaterialSense 是一个混凝土抗压强度预测研究与教学项目，包含按配方分组的评估、预测区间和交互界面。跨来源实验属于探索性评估，不能作为工程设计依据。[查看中文项目介绍](https://derekqi.com/zh/projects/materialsense/)。
 
 ## Research design and evidence
 
